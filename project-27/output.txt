@@ -1,0 +1,34 @@
+SMART GARDEN MONITOR - OUTPUT
+
+===== SMART GARDEN MONITOR =====
+
+Enter soil moisture (%): 25
+
+Soil is dry!
+Water the plant.
+
+===== MONITORING COMPLETE =====
+
+
+SECOND TEST
+
+===== SMART GARDEN MONITOR =====
+
+Enter soil moisture (%): 50
+
+Soil moisture is normal.
+Plant is healthy.
+
+===== MONITORING COMPLETE =====
+
+
+THIRD TEST
+
+===== SMART GARDEN MONITOR =====
+
+Enter soil moisture (%): 80
+
+Soil is very wet!
+Do not water the plant.
+
+===== MONITORING COMPLETE =====
